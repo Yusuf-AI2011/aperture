@@ -1,0 +1,48 @@
+.intro {
+    position: relative;
+    width: 1200px;
+    padding: 50px;
+    margin: auto;
+    background-image: url(/images/IMAGEmountain1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+    &-text1 {
+        position: relative;
+        top: 280px;
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 20px;
+        text-align: center;
+        color: #C0C0C0;
+    }
+
+    &-text {
+        width: 580px;
+        margin: auto;
+        margin-top: 400px;
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 20px;
+        text-align: center;
+        color: #C0C0C0;
+    }
+
+    &-title {
+        position: absolute;
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 54px;
+        line-height: 59px;
+        text-align: center;
+        color: #FFFFFF;
+        left: 440px;
+        margin-top: 300px;
+    }
+}

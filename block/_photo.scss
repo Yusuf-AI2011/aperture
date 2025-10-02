@@ -1,0 +1,72 @@
+.photo {
+    width: 1200px;
+    padding: 50px;
+    margin: auto;
+    background-color: #000000;
+
+    &-title {
+        width: 570px;
+        margin: auto;
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 40px;
+        line-height: 42px;
+        text-align: center;
+        color: #FFFFFF;
+    }
+
+    &-text {
+        margin-top: 20px;
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 24px;
+        line-height: 30px;
+        text-align: center;
+        color: #C0C0C0;
+    }
+
+    &-button {
+        width: 160px;
+        height: 40px;
+        border-radius: 10px;
+        border: none;
+        background-color: #FFFFFF;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin: auto;
+        margin-top: 20px;
+    }
+
+    &-circle {
+        width: 30px;
+        height: 30px;
+        border-radius: 10px;
+        background-color: #000000;
+        transition-property: all;
+        transition-duration: 1s;
+    }
+
+    &-text1 {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 20px;
+        text-align: center;
+        letter-spacing: 0.4px;
+        color: #000000;
+        transition-property: all;
+        transition-duration: 1s;
+    }
+
+    &-button:hover &-circle {
+        transform: translate(110px);
+    }
+
+    &-button:hover &-text1 {
+        transform: translate(-40px);
+    }
+}

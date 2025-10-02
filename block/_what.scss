@@ -1,0 +1,138 @@
+.what {
+    width: 1200px;
+    padding: 50px;
+    margin: auto;
+    background-color: #000000;
+
+    &-title {
+        margin-top: 50px;
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 40px;
+        line-height: 42px;
+        text-align: center;
+        color: #FFFFFF;
+    }
+
+    &-text {
+        margin-top: 20px;
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 30px;
+        text-align: center;
+        color: #C0C0C0;
+    }
+
+    &-boxes {
+        margin-top: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+
+    &-box {
+        position: relative;
+        width: 400px;
+        height: 500px;
+        padding: 10px;
+        background-image: url(/images/IMAGEtech1.png);
+        
+    }
+
+    &-box1 {
+        position: relative;
+        width: 400px;
+        height: 500px;
+        padding: 10px;
+        background-image: url(/images/IMAGEtech2.png);
+    }
+
+    &-box2 {
+        position: relative;
+        width: 400px;
+        height: 500px;
+        padding: 10px;
+        background-image: url(/images/IMAGEtech3.png);
+    }
+
+    &-box3 {
+        position: relative;
+        width: 400px;
+        height: 500px;
+        padding: 10px;
+        background-image: url(/images/IMAGEtech4.png);
+    }
+
+    &-title1 {
+        position: absolute;
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 20px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: #FFFFFF;
+        top: 300px;
+    }
+
+    &-text1 {
+        position: absolute;
+        width: 400px;
+        height: 80px;
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 10px;
+        line-height: 20px;
+        color: #C0C0C0;
+        top: 350px;
+    }
+
+    &-button {
+        width: 150px;
+        height: 40px;
+        background-color: #ffffff;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        border-radius: 10px;
+        margin-top: 430px;
+    }
+
+    &-circle {
+        width: 30px;
+        height: 30px;
+        border-radius: 10px;
+        background-color: #000000;
+        transition-property: all;
+        transition-duration: 1s;
+    }
+
+    &-text2 {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 15px;
+        line-height: 20px;
+        letter-spacing: 0.4px;
+        color: #000000;
+        transition-property: all;
+        transition-duration: 1s;
+    }
+
+    &-button:hover &-circle {
+        transform: translate(100px);
+    }
+
+
+    &-button:hover &-text2 {
+        transform: translate(-50px);
+    }
+
+}
